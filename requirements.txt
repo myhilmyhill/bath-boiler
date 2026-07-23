@@ -1,0 +1,7 @@
+torch>=2.0.0
+numpy
+matplotlib
+onnx<=1.16
+onnxruntime-qnn
+onnxscript>=0.7.0
+torch
